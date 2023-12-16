@@ -1,11 +1,11 @@
 Disribution function for cold gas:
 
-a = 50 cm
-diff cross section = 1e-16 cm^2
-m_g = 2 * m_p;
-T0 = 0.5 eV;
-n0 = 4e12 cm^{-3};
-Tp = 100 eV;
-np = 5e11 cm^{-3};
+* a = 50 cm
+* diff cross section = 1e-16 cm^2
+* m_g = 2 * m_p
+* T0 = 0.5 eV
+* n0 = 4e12 cm^{-3}
+* Tp = 100 eV
+* np = 5e11 cm^{-3}
 
 ![DF_cold](https://github.com/EduardFedorenkov/Gas-Expander-Model/assets/79554504/9ce136a8-5e61-474c-8bf0-f0515371abd5)
