@@ -12,3 +12,6 @@ Disribution function for cold gas:
 
 
 ![DF_hot](https://github.com/EduardFedorenkov/Gas-Expander-Model/assets/79554504/bc58ef54-7eab-41ee-a094-c6997006f9af)
+
+![model_limitations](https://github.com/EduardFedorenkov/Gas-Expander-Model/assets/79554504/24c335da-8df3-43aa-868e-dc40214017e6)
+
