@@ -10,8 +10,10 @@ Disribution function for cold gas:
 
 ![DF_cold](https://github.com/EduardFedorenkov/Gas-Expander-Model/assets/79554504/9ce136a8-5e61-474c-8bf0-f0515371abd5)
 
-
 ![DF_hot](https://github.com/EduardFedorenkov/Gas-Expander-Model/assets/79554504/bc58ef54-7eab-41ee-a094-c6997006f9af)
 
 ![model_limitations](https://github.com/EduardFedorenkov/Gas-Expander-Model/assets/79554504/24c335da-8df3-43aa-868e-dc40214017e6)
+
+![model_limitations_rus](https://github.com/EduardFedorenkov/Gas-Expander-Model/assets/79554504/10c628d7-edf3-4616-bfa8-9fc2861faa0f)
+
 
