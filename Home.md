@@ -27,3 +27,5 @@ Disribution function for cold gas:
 * np = 1e14 cm^{-3}
 
 ![n_in_log_full](https://github.com/EduardFedorenkov/Gas-Expander-Model/assets/79554504/5a5391f5-63f4-4881-8f5e-bbf36929f39b)
+
+![DF_hot_dense_pl](https://github.com/EduardFedorenkov/Gas-Expander-Model/assets/79554504/4b9be5cb-6df7-444a-b935-e10443a0dca6)
