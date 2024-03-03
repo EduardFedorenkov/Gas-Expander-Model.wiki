@@ -30,10 +30,11 @@ Disribution function for cold gas:
 
 ![DF_hot_dense_pl](https://github.com/EduardFedorenkov/Gas-Expander-Model/assets/79554504/4b9be5cb-6df7-444a-b935-e10443a0dca6)
 
-![H_callisions_dense_plasma](https://github.com/EduardFedorenkov/Gas-Expander-Model/assets/79554504/62d0e07f-7f45-4254-91c4-d4c485aefe4a)
-![H_callisions_thin_plasma](https://github.com/EduardFedorenkov/Gas-Expander-Model/assets/79554504/2a68db36-a103-4019-b6af-fca50f25cdb5)
-![H2_callisions_thin_plasma](https://github.com/EduardFedorenkov/Gas-Expander-Model/assets/79554504/d452b0de-6baa-4ec7-9009-b3b6a6ca2df5)
-![H2_callisions_dense_plasma](https://github.com/EduardFedorenkov/Gas-Expander-Model/assets/79554504/1a94e5ec-a242-40fc-8126-f8ef68eb852d)
+![H_callisions_thin_plasma](https://github.com/EduardFedorenkov/Gas-Expander-Model/assets/79554504/66810764-6680-4fcf-82f1-a59ba6780de8)
+![H2_callisions_thin_plasma](https://github.com/EduardFedorenkov/Gas-Expander-Model/assets/79554504/ad8434c8-3226-4944-a924-0f4c876e18c1)
+![H2_callisions_dense_plasma](https://github.com/EduardFedorenkov/Gas-Expander-Model/assets/79554504/208c3288-712d-4605-8cd8-474f27041bdd)
+![H_callisions_dense_plasma](https://github.com/EduardFedorenkov/Gas-Expander-Model/assets/79554504/19888dd5-7e8d-42b1-8a7b-76d93ee45b04)
+
 
 
 
